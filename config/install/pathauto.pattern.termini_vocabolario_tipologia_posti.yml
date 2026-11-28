@@ -6,7 +6,7 @@ dependencies:
 id: termini_vocabolario_tipologia_posti
 label: 'Termini vocabolario tipologia posti'
 type: 'canonical_entities:taxonomy_term'
-pattern: 'tipologia-posti/[term:name]'
+pattern: '/tipologia-posti/[term:name]'
 selection_criteria:
   65a90bd0-aefe-4da3-9cb8-e78a008ad10f:
     id: 'entity_bundle:taxonomy_term'

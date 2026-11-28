@@ -6,7 +6,7 @@ dependencies:
 id: termini_vocabolario_azioni
 label: 'Termini vocabolario azioni'
 type: 'canonical_entities:taxonomy_term'
-pattern: 'azioni/[term:name]'
+pattern: '/azioni/[term:name]'
 selection_criteria:
   d9302582-c948-4090-8283-60e8e6e396a0:
     id: 'entity_bundle:taxonomy_term'
@@ -19,4 +19,3 @@ selection_criteria:
 selection_logic: and
 weight: -5
 relationships: {  }
-

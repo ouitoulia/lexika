@@ -6,7 +6,7 @@ dependencies:
 id: termini_vocabolario_indirizzi_di_studio
 label: 'Termini vocabolario indirizzi di studio'
 type: 'canonical_entities:taxonomy_term'
-pattern: 'servizi/indirizzi-di-studio/[term:name]'
+pattern: '/servizi/indirizzi-di-studio/[term:name]'
 selection_criteria:
   83393869-358d-40db-add3-a08f0be8482e:
     id: 'entity_bundle:taxonomy_term'

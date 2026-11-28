@@ -6,7 +6,7 @@ dependencies:
 id: termini_vocabolario_tipologia_strutture
 label: 'Termini vocabolario tipologia strutture'
 type: 'canonical_entities:taxonomy_term'
-pattern: 'scuola/organizzazione/[term:name]'
+pattern: '/scuola/organizzazione/[term:name]'
 selection_criteria:
   48f7f788-c912-4b37-ba98-9c16f4315c89:
     id: 'entity_bundle:taxonomy_term'

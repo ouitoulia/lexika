@@ -6,7 +6,7 @@ dependencies:
 id: termini_vocabolario_tipologia_luoghi
 label: 'Termini vocabolario tipologia luoghi'
 type: 'canonical_entities:taxonomy_term'
-pattern: 'scuola/i-luoghi/[term:name]'
+pattern: '/scuola/i-luoghi/[term:name]'
 selection_criteria:
   bf922e22-8cc1-4627-8004-69087c45be14:
     id: 'entity_bundle:taxonomy_term'

@@ -6,7 +6,7 @@ dependencies:
 id: termini_vocabolario_tipologia_istituti
 label: 'Termini vocabolario tipologia istituti'
 type: 'canonical_entities:taxonomy_term'
-pattern: 'istituti/[term:name]'
+pattern: '/istituti/[term:name]'
 selection_criteria:
   cc15caa9-b086-435d-bd17-5e44ba05935e:
     id: 'entity_bundle:taxonomy_term'
@@ -19,4 +19,3 @@ selection_criteria:
 selection_logic: and
 weight: -5
 relationships: {  }
-

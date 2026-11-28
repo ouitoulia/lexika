@@ -8,4 +8,3 @@ target_entity_type_id: taxonomy_term
 target_bundle: anni_scolastici
 default_langcode: it
 language_alterable: true
-

@@ -6,7 +6,7 @@ dependencies:
 id: termini_vocabolario_stato_progetti
 label: 'Termini vocabolario Stato dei progetti'
 type: 'canonical_entities:taxonomy_term'
-pattern: 'stato-progetti/[term:name]'
+pattern: '/stato-progetti/[term:name]'
 selection_criteria:
   b16b099b-06c6-422e-9441-14cd7e7d2429:
     id: 'entity_bundle:taxonomy_term'

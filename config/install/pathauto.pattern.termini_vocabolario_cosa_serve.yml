@@ -6,7 +6,7 @@ dependencies:
 id: termini_vocabolario_cosa_serve
 label: 'Termini vocabolario cosa serve'
 type: 'canonical_entities:taxonomy_term'
-pattern: 'cosa-serve/[term:name]'
+pattern: '/cosa-serve/[term:name]'
 selection_criteria:
   cbf73835-5826-4765-b589-781d5d66c96a:
     id: 'entity_bundle:taxonomy_term'

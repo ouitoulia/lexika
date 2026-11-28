@@ -6,7 +6,7 @@ dependencies:
 id: termini_vocabolario_tipologia_notizie
 label: 'Termini vocabolario tipologia notizie'
 type: 'canonical_entities:taxonomy_term'
-pattern: 'novita/[term:name]'
+pattern: '/novita/[term:name]'
 selection_criteria:
   4d9dfa85-1b96-4c60-841c-2b4e777c17af:
     id: 'entity_bundle:taxonomy_term'

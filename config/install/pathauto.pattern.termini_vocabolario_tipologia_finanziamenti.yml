@@ -6,7 +6,7 @@ dependencies:
 id: termini_vocabolario_tipologia_finanziamenti
 label: 'Termini vocabolario tipologia finanziamenti'
 type: 'canonical_entities:taxonomy_term'
-pattern: 'finanziamenti/[term:name]'
+pattern: '/finanziamenti/[term:name]'
 selection_criteria:
   fea1882b-c293-41ce-a7f4-48e0da4d7457:
     id: 'entity_bundle:taxonomy_term'
