@@ -12,7 +12,7 @@ dependencies:
   - drupal:taxonomy
   - pathauto:pathauto
 
-# Information added by GitHub Action packaging script on 2026-11-21
-version: '3.1.0'
+# Information added by GitHub Action packaging script on 2026-11-28
+version: '3.2.0'
 project: 'Lexika'
-datestamp: 1795272398
+datestamp: 1795874928
