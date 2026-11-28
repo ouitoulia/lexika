@@ -13,6 +13,6 @@ dependencies:
   - pathauto:pathauto
 
 # Information added by GitHub Action packaging script on 2026-11-28
-version: '3.2.0'
+version: '3.3.0'
 project: 'Lexika'
-datestamp: 1795874928
+datestamp: 1795875667
