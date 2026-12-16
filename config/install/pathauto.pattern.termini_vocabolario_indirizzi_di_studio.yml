@@ -11,11 +11,11 @@ selection_criteria:
   83393869-358d-40db-add3-a08f0be8482e:
     id: 'entity_bundle:taxonomy_term'
     negate: false
-    uuid: 83393869-358d-40db-add3-a08f0be8482e
     context_mapping:
       taxonomy_term: taxonomy_term
     bundles:
       indirizzi_di_studio: indirizzi_di_studio
+    uuid: 83393869-358d-40db-add3-a08f0be8482e
 selection_logic: and
 weight: -5
 relationships: {  }

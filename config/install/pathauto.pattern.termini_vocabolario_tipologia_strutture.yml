@@ -11,11 +11,11 @@ selection_criteria:
   48f7f788-c912-4b37-ba98-9c16f4315c89:
     id: 'entity_bundle:taxonomy_term'
     negate: false
-    uuid: 48f7f788-c912-4b37-ba98-9c16f4315c89
     context_mapping:
       taxonomy_term: taxonomy_term
     bundles:
       tipologia_strutture: tipologia_strutture
+    uuid: 48f7f788-c912-4b37-ba98-9c16f4315c89
 selection_logic: and
 weight: -5
 relationships: {  }

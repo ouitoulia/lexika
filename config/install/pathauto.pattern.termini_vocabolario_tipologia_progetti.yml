@@ -11,11 +11,11 @@ selection_criteria:
   8e651bcc-14ea-4e5c-aa03-14dc67da8699:
     id: 'entity_bundle:taxonomy_term'
     negate: false
-    uuid: 8e651bcc-14ea-4e5c-aa03-14dc67da8699
     context_mapping:
       taxonomy_term: taxonomy_term
     bundles:
       tipologia_progetti: tipologia_progetti
+    uuid: 8e651bcc-14ea-4e5c-aa03-14dc67da8699
 selection_logic: and
 weight: -5
 relationships: {  }

@@ -11,11 +11,11 @@ selection_criteria:
   cbf73835-5826-4765-b589-781d5d66c96a:
     id: 'entity_bundle:taxonomy_term'
     negate: false
-    uuid: cbf73835-5826-4765-b589-781d5d66c96a
     context_mapping:
       taxonomy_term: taxonomy_term
     bundles:
       cosa_serve: cosa_serve
+    uuid: cbf73835-5826-4765-b589-781d5d66c96a
 selection_logic: and
 weight: -5
 relationships: {  }

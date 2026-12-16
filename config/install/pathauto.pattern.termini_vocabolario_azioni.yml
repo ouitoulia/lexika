@@ -11,11 +11,11 @@ selection_criteria:
   d9302582-c948-4090-8283-60e8e6e396a0:
     id: 'entity_bundle:taxonomy_term'
     negate: false
-    uuid: d9302582-c948-4090-8283-60e8e6e396a0
     context_mapping:
       taxonomy_term: taxonomy_term
     bundles:
       azioni: azioni
+    uuid: d9302582-c948-4090-8283-60e8e6e396a0
 selection_logic: and
 weight: -5
 relationships: {  }

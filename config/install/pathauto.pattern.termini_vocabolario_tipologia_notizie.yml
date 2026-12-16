@@ -11,11 +11,11 @@ selection_criteria:
   4d9dfa85-1b96-4c60-841c-2b4e777c17af:
     id: 'entity_bundle:taxonomy_term'
     negate: false
-    uuid: 4d9dfa85-1b96-4c60-841c-2b4e777c17af
     context_mapping:
       taxonomy_term: taxonomy_term
     bundles:
       tipologia_notizie: tipologia_notizie
+    uuid: 4d9dfa85-1b96-4c60-841c-2b4e777c17af
 selection_logic: and
 weight: -5
 relationships: {  }

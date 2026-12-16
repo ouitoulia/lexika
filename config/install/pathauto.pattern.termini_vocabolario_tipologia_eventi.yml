@@ -11,11 +11,11 @@ selection_criteria:
   7d9b98b6-f411-4e24-a605-afe5ad74320b:
     id: 'entity_bundle:taxonomy_term'
     negate: false
-    uuid: 7d9b98b6-f411-4e24-a605-afe5ad74320b
     context_mapping:
       taxonomy_term: taxonomy_term
     bundles:
       tipologia_eventi: tipologia_eventi
+    uuid: 7d9b98b6-f411-4e24-a605-afe5ad74320b
 selection_logic: and
 weight: -5
 relationships: {  }

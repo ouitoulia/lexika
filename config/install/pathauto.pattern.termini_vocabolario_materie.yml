@@ -11,11 +11,11 @@ selection_criteria:
   3a5b01da-459d-45f2-b0b2-f17eb6d8e2a0:
     id: 'entity_bundle:taxonomy_term'
     negate: false
-    uuid: 3a5b01da-459d-45f2-b0b2-f17eb6d8e2a0
     context_mapping:
       taxonomy_term: taxonomy_term
     bundles:
       materie: materie
+    uuid: 3a5b01da-459d-45f2-b0b2-f17eb6d8e2a0
 selection_logic: and
 weight: -5
 relationships: {  }

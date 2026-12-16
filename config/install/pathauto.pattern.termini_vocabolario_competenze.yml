@@ -11,11 +11,11 @@ selection_criteria:
   a17f47db-24ea-44c6-a83b-5fc3a9d683e8:
     id: 'entity_bundle:taxonomy_term'
     negate: false
-    uuid: a17f47db-24ea-44c6-a83b-5fc3a9d683e8
     context_mapping:
       taxonomy_term: taxonomy_term
     bundles:
       competenze: competenze
+    uuid: a17f47db-24ea-44c6-a83b-5fc3a9d683e8
 selection_logic: and
 weight: -5
 relationships: {  }

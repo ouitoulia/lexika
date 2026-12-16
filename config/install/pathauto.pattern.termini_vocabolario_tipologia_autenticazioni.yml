@@ -11,11 +11,11 @@ selection_criteria:
   79da94dd-81de-4960-89b6-b402e03fb653:
     id: 'entity_bundle:taxonomy_term'
     negate: false
-    uuid: 79da94dd-81de-4960-89b6-b402e03fb653
     context_mapping:
       taxonomy_term: taxonomy_term
     bundles:
       tipologia_autenticazioni: tipologia_autenticazioni
+    uuid: 79da94dd-81de-4960-89b6-b402e03fb653
 selection_logic: and
 weight: -5
 relationships: {  }
